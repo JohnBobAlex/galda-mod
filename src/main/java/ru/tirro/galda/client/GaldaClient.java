@@ -1,6 +1,6 @@
 package ru.tirro.galda.client;
 
-import net.minecraft.client.model.ZombieModel;
+import net.minecraft.client.model.HumanoidModel;
 import net.minecraft.client.renderer.entity.EntityRendererProvider;
 import net.minecraft.client.renderer.entity.HumanoidMobRenderer;
 import net.minecraft.resources.ResourceLocation;
@@ -19,11 +19,11 @@ public class GaldaClient {
         event.registerEntityRenderer(GaldaMod.GOLD_INGOT_PROJECTILE.get(),
                 context -> new net.minecraft.client.renderer.entity.ThrownItemRenderer<>(context));
     }
-    private static class GaldaRenderer extends HumanoidMobRenderer<GaldaEntity, ZombieModel<GaldaEntity>> {
+    private static class GaldaRenderer extends HumanoidMobRenderer<GaldaEntity, HumanoidModel<GaldaEntity> {
         private static final ResourceLocation TEXTURE =
                 new ResourceLocation(GaldaMod.MODID, "textures/entity/galda.png");
         GaldaRenderer(EntityRendererProvider.Context context) {
-            super(context, new ZombieModel<>(context.bakeLayer(net.minecraft.client.model.geom.ModelLayers.ZOMBIE)), 0.5F);
+            super(context, new HumanoidModel<>(context.bakeLayer(net.minecraft.client.model.geom.ModelLayers.ZOMBIE)), 0.5F);
         }
         @Override public ResourceLocation getTextureLocation(GaldaEntity entity) { return TEXTURE; }
     }
