@@ -3,7 +3,7 @@ package ru.tirro.galda;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.MobCategory;
 import net.minecraft.world.item.CreativeModeTabs;
-import net.minecraft.world.item.SpawnEggItem;
+import net.minecraftforge.common.ForgeSpawnEggItem;
 import net.minecraftforge.event.BuildCreativeModeTabContentsEvent;
 import net.minecraftforge.event.entity.EntityAttributeCreationEvent;
 import net.minecraftforge.eventbus.api.IEventBus;
@@ -29,9 +29,9 @@ public class GaldaMod {
                     .clientTrackingRange(8)
                     .build("galda"));
 
-    public static final RegistryObject<SpawnEggItem> GALDA_SPAWN_EGG =
+    public static final RegistryObject<Item> GALDA_SPAWN_EGG =
             ITEMS.register("galda_spawn_egg", () ->
-                    new SpawnEggItem(GALDA.get(), 0x39A83B, 0x263326,
+                    new ForgeSpawnEggItem(GALDA, 0x394A38, 0x263126,
                             new net.minecraft.world.item.Item.Properties()));
 
     public GaldaMod() {
