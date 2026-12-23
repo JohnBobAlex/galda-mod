@@ -19,7 +19,7 @@ public class GaldaClient {
         event.registerEntityRenderer(GaldaMod.GOLD_INGOT_PROJECTILE.get(),
                 context -> new net.minecraft.client.renderer.entity.ThrownItemRenderer<>(context));
     }
-    private static class GaldaRenderer extends HumanoidMobRenderer<GaldaEntity, HumanoidModel<GaldaEntity> {
+    private static class GaldaRenderer extends HumanoidMobRenderer<GaldaEntity, HumanoidModel<GaldaEntity>> {
         private static final ResourceLocation TEXTURE =
                 new ResourceLocation(GaldaMod.MODID, "textures/entity/galda.png");
         GaldaRenderer(EntityRendererProvider.Context context) {
