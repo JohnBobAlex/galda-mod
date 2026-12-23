@@ -24,6 +24,8 @@ public class GaldaMod {
             DeferredRegister.create(ForgeRegistries.ENTITY_TYPES, MODID);
     public static final DeferredRegister<net.minecraft.world.item.Item> ITEMS =
             DeferredRegister.create(ForgeRegistries.ITEMS, MODID);
+    public static final DeferredRegister<SoundEvent> SOUNDS = DeferredRegister.create(ForgeRegistries.SOUND_EVENTS, MODID);
+public static final RegistryObject<SoundEvent> GOLD_THROW = SOUNDS.register("gold_throw", () -> SoundEvent.createVariableRangeEvent(new ResourceLocation(MODID, "gold_throw")));
 
     public static final RegistryObject<EntityType<GaldaEntity>> GALDA =
             ENTITIES.register("galda", () -> EntityType.Builder
@@ -37,9 +39,9 @@ public class GaldaMod {
                     .sized(0.25F, 0.25F).clientTrackingRange(4).updateInterval(10)
                     .build("gold_ingot_projectile"));
 
-    public static final RegistryObject<SpawnEggItem> GALDA_SPAWN_EGG =
+    public static final RegistryObject<Item> GALDA_SPAWN_EGG =
             ITEMS.register("galda_spawn_egg", () ->
-                    new SpawnEggItem(GALDA.get(), 0xD99B18, 0x242126,
+                    new ForgeSpawnEggItem(GALDA, 0xD99B1B, 0x242120,
                             new net.minecraft.world.item.Item.Properties()));
 
     public GaldaMod() {
