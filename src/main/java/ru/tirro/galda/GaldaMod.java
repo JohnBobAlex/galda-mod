@@ -53,7 +53,7 @@ public class GaldaMod {
                     .build("gold_ingot_projectile"));
 
     public static final RegistryObject<Item> GALDA_SPAWN_EGG =
-            ITEMS.register("galda_spawn_egg", () -> new ForgeSpawnEggItem
+            ITEMS.register("galda_spawn_egg", () -> new ForgeSpawnEggItem(
                     GALDA, 0xD99B1B, 0x242120, new Item.Properties()));
 
     // Powerful custom sword with high attack damage.
