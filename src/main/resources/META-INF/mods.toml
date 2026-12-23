@@ -1,0 +1,20 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+[[mods]]
+modId="galda"
+version="1.1.0"
+displayName="Галда"
+description='''Добавляет Галду в чёрном костюме и пиксельных очках, который атакует золотыми слитками.'''
+[[dependencies.galda]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.galda]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.20.2)"
+ordering="NONE"
+side="BOTH"

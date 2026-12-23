@@ -1,0 +1,8 @@
+{
+  "gold_throw": {
+    "subtitle": "Галда бросает золотой слиток",
+    "sounds": [
+      { "name": "galda:gold_throw", "stream": false }
+    ]
+  }
+}
