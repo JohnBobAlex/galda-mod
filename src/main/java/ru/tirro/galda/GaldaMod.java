@@ -6,7 +6,7 @@ import net.minecraft.world.entity.SpawnPlacements;
 import net.minecraft.world.entity.Mob;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
-import net.minecraft.world.item.SpawnEggItem;
+import net.minecraftforge.common.ForgeSpawnEggItem;
 import net.minecraft.world.item.SwordItem;
 import net.minecraft.world.item.Tiers;
 import net.minecraft.world.level.levelgen.Heightmap;
@@ -52,9 +52,9 @@ public class GaldaMod {
                     .updateInterval(10)
                     .build("gold_ingot_projectile"));
 
-    public static final RegistryObject<SpawnEggItem> GALDA_SPAWN_EGG =
-            ITEMS.register("galda_spawn_egg", () -> new SpawnEggItem(
-                    GALDA.get(), 0xD99B18, 0x242126, new Item.Properties()));
+    public static final RegistryObject<Item> GALDA_SPAWN_EGG =
+            ITEMS.register("galda_spawn_egg", () -> new ForgeSpawnEggItem
+                    GALDA, 0xD99B1B, 0x242120, new Item.Properties()));
 
     // Powerful custom sword with high attack damage.
     public static final RegistryObject<Item> ULTRA_GOLD_SWORD =
