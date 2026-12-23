@@ -3,7 +3,11 @@ package ru.tirro.galda;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.MobCategory;
 import net.minecraft.world.item.CreativeModeTabs;
-import net.minecraft.world.item.SpawnEggItem;\nimport net.minecraft.sounds.SoundEvent;\nimport net.minecraft.resources.ResourceLocation;\nimport net.minecraftforge.registries.ForgeRegistries;
+import net.minecraft.world.item.Item;
+import net.minecraftforge.common.ForgeSpawnEggItem;
+import net.minecraft.sounds.SoundEvent;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.event.BuildCreativeModeTabContentsEvent;
 import net.minecraftforge.event.entity.EntityAttributeCreationEvent;
 import net.minecraftforge.eventbus.api.IEventBus;
@@ -41,7 +45,8 @@ public class GaldaMod {
     public GaldaMod() {
         IEventBus bus = FMLJavaModLoadingContext.get().getModEventBus();
         ENTITIES.register(bus);
-        ITEMS.register(bus);\n        SOUNDS.register(bus);
+        ITEMS.register(bus);
+        SOUNDS.register(bus);
         bus.addListener(this::addAttributes);
         bus.addListener(this::addCreative);
     }
