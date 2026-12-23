@@ -1,0 +1,8 @@
+{
+  "gold_throw": {
+    "subtitle": "subtitle.galda.gold_throw",
+    "sounds": [
+      { "name": "galda:gold_throw", "stream": false }
+    ]
+  }
+}
