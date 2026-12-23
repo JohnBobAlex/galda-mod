@@ -18,7 +18,8 @@ import net.minecraft.world.entity.projectile.Projectile;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.ai.goal.target.NearestAttackableTargetGoal;
 import net.minecraft.world.entity.monster.RangedAttackMob;
-import net.minecraft.world.level.Level;\nimport net.minecraft.sounds.SoundSource;
+import net.minecraft.world.level.Level;
+import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.phys.Vec3;
 import java.util.List;
 
@@ -60,7 +61,8 @@ public class GaldaEntity extends Monster implements RangedAttackMob {
         double dz = target.getZ() - getZ();
         double horizontal = Math.sqrt(dx * dx + dz * dz);
         gold.shoot(dx, dy + horizontal * 0.12D, dz, 1.35F, 2.0F);
-        level().playSound(null, blockPosition(), GaldaMod.GOLD_THROW.get(), SoundSource.HOSTILE, 1.0F, 1.0F);\n        level().addFreshEntity(gold);
+        level().playSound(null, blockPosition(), GaldaMod.GOLD_THROW.get(), SoundSource.HOSTILE, 1.0F, 1.0F);
+        level().addFreshEntity(gold);
     }
     @Override public void tick() {
         super.tick();
